@@ -1,0 +1,22 @@
+:root{
+  --ems-primary:#1f4e79;
+  --ems-accent:#2d7dd2;
+  --ems-bg:#f4f6f9;
+}
+
+.ems-bg{background:var(--ems-bg);}
+.ems-navbar{background:var(--ems-primary);}
+
+.ems-card{border:0; box-shadow:0 8px 20px rgba(16,24,40,.06); border-radius:14px;}
+.ems-card .card-header{background:#fff; border-bottom:1px solid rgba(16,24,40,.06);}
+
+.ems-icon{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:18px;}
+
+.ems-pill{display:inline-flex; align-items:center; gap:.5rem; padding:.4rem .6rem; border-radius:999px; background:#fff; border:1px solid rgba(16,24,40,.08);}
+
+.ems-alert{border:1px solid rgba(16,24,40,.08); border-left-width:6px; border-radius:12px; padding:.75rem .85rem; background:#fff;}
+.ems-alert.high{border-left-color:#dc3545;}
+.ems-alert.medium{border-left-color:#fd7e14;}
+.ems-alert.low{border-left-color:#0dcaf0;}
+
+.ems-reco{border:1px solid rgba(16,24,40,.08); border-radius:12px; padding:.75rem .85rem; background:#fff;}
